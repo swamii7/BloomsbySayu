@@ -1,0 +1,9 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <title>Blooms by Sayu</title>
+  <rect width="180" height="180" rx="28" fill="#fdf5f6"/>
+  <g font-family="DejaVu Serif, Georgia, serif" text-anchor="middle">
+    <text x="90" y="60" font-size="38" fill="#5b2038">Blooms</text>
+    <text x="90" y="101" font-size="34" font-style="italic" fill="#bf597b">by</text>
+    <text x="90" y="147" font-size="44" fill="#5b2038">Sayu</text>
+  </g>
+</svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bloomsbysayu.com/sitemap.xml

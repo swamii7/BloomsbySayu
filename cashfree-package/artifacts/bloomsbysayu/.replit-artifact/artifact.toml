@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "BloomsbySayu"
+description = "A baby-pink florist boutique website inspired by Nisoblooms, featuring flower collections, product browsing and a shopping bag, with easy-to-update shop details."
+version = "1.0.0"
+id = "artifacts/bloomsbysayu"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 26176
+
+[services.development]
+run = "pnpm --filter @workspace/bloomsbysayu run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/bloomsbysayu", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/bloomsbysayu/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "26176"
+BASE_PATH = "/"

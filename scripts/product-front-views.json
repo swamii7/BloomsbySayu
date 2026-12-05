@@ -1,0 +1,18 @@
+{
+  "burgundy-white-hibiscus-garland-big": { "rotate": 90 },
+  "crimson-hibiscus-garland-small": { "rotate": 90 },
+  "shree-swami-samarth-car-hanging": { "verticalShear": 0.12 },
+  "shree-swami-samarth-tilak-view": { "verticalShear": 0.11 },
+  "blush-pink-hibiscus-garland-small": {
+    "source": "attached_assets/white-background-cutouts/front-facing/blush-pink-hibiscus-garland-small.png"
+  },
+  "pink-white-red-yellow-garland-small": {
+    "source": "attached_assets/white-background-cutouts/front-facing/pink-white-red-yellow-garland-small.png"
+  },
+  "ferrero-gold-front": {
+    "source": "attached_assets/white-background-cutouts/front-facing/ferrero-gold-front.png"
+  },
+  "ferrero-gold-detail": {
+    "source": "attached_assets/white-background-cutouts/front-facing/ferrero-gold-detail.png"
+  }
+}
