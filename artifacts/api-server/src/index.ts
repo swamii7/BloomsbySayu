@@ -1,4 +1,4 @@
-import cashfreeRouter from "./cashfree";
+import app from "./app";
 import { logger } from "./lib/logger";
 
 const rawPort = process.env["PORT"];
