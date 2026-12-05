@@ -1,12 +1,11 @@
 # BloomsbySayu source export
 
-This branch contains two separate versions:
+This repository contains the BloomsbySayu storefront and API workspace.
 
-- Repository root: the current BloomsbySayu Replit app, exported as-is, including manually copied partial payment code.
-- cashfree-package/: the original uploaded Cashfree sandbox implementation package, kept separate and NOT merged into the app.
+## Cashfree sandbox integration
 
-The Cashfree integration is incomplete in the current app. This export does not certify that the uploaded package builds or works. No real Cashfree order, checkout, payment, or webhook tests were executed as part of this export. No deployment or payment activation was performed.
+The `cashfree-sandbox-integration` branch merges the Cashfree sandbox checkout into the existing app. It includes server-priced order creation, PostgreSQL order persistence, payment-status verification, signed webhook handling, idempotency, and storefront checkout/order-status routes. Checkout remains disabled by default with `VITE_CASHFREE_CHECKOUT_ENABLED=false`.
 
-Credentials, environment files, private workspace instructions, dependencies, generated builds, and database records are excluded. The root lockfile describes the current app, not the separate package.
+See [`artifacts/api-server/CASHFREE_SANDBOX.md`](artifacts/api-server/CASHFREE_SANDBOX.md) for required Replit Secrets, sandbox configuration, routes, and acceptance tests.
 
-Do not use live payment keys. Review and test the integration independently before enabling checkout.
+**Verification status:** changes are staged for review. A GitHub commit does not mean the workspace build, PostgreSQL connection, Cashfree API, checkout, or webhook tests have passed. Do not enable checkout until those tests are executed. Live payments are not configured or enabled.

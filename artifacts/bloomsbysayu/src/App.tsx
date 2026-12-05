@@ -9,6 +9,8 @@ import Shop from '@/pages/shop';
 import ProductPage from '@/pages/product';
 import Story from '@/pages/story';
 import Contact from '@/pages/contact';
+import CheckoutPage from '@/pages/checkout';
+import OrderStatusPage from '@/pages/order-status';
 import { Shell } from '@/components/site';
 import { BagProvider } from '@/hooks/use-bag';
 import { SearchMetadata } from '@/components/search-metadata';
@@ -33,6 +35,8 @@ function Router() {
         <Route path="/product/:id" component={ProductPage} />
         <Route path="/story" component={Story} />
         <Route path="/contact" component={Contact} />
+        <Route path="/checkout" component={CheckoutPage} />
+        <Route path="/order-status" component={OrderStatusPage} />
         <Route component={NotFound} />
       </Switch>
     </RoutedErrorBoundary>
